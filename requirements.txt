@@ -1,0 +1,17 @@
+# Log Processor - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core data processing
+pandas>=1.4.0
+numpy>=1.21.0
+
+# API integration
+requests>=2.27.0
+
+# Jupyter notebook
+jupyter>=1.0.0
+ipykernel>=6.0.0
+ipython>=8.0.0
+
+# Optional: Build standalone executables
+# pyinstaller>=5.0

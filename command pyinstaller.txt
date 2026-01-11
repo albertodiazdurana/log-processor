@@ -1,0 +1,1 @@
+pyinstaller.exe --onefile --icon=C:\Users\User\Documents\GitHub\company\_Deployment\_files\app-icon.ico C:\Users\User\Documents\GitHub\company\_Deployment\dataTransformation2022-Deployment_PROTOTYP.py
